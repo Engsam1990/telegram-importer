@@ -1,0 +1,35 @@
+2025/04/22-17:50:59.840 4de0 Reusing MANIFEST C:\Users\admin\python\whatsapp_selenium_profile\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/04/22-17:50:59.848 4de0 Recovering log #2170
+2025/04/22-17:51:00.098 4de0 Reusing old log C:\Users\admin\python\whatsapp_selenium_profile\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/002170.log 
+2025/04/22-17:51:09.307 5d3c Level-0 table #2180: started
+2025/04/22-17:51:09.419 5d3c Level-0 table #2180: 1131632 bytes OK
+2025/04/22-17:51:09.424 5d3c Delete type=0 #2170
+2025/04/22-17:51:09.425 4de0 Manual compaction at level-0 from '\x00V\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00W\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/04/22-17:51:14.120 581c Compacting 1@1 + 6@2 files
+2025/04/22-17:51:14.420 581c Generated table #2181@1: 45223 keys, 2193588 bytes
+2025/04/22-17:51:14.604 581c Generated table #2182@1: 42461 keys, 2220000 bytes
+2025/04/22-17:51:14.767 581c Generated table #2183@1: 47039 keys, 2204538 bytes
+2025/04/22-17:51:14.921 581c Generated table #2184@1: 41354 keys, 2206638 bytes
+2025/04/22-17:51:15.041 581c Generated table #2185@1: 34898 keys, 2177470 bytes
+2025/04/22-17:51:15.206 581c Generated table #2186@1: 73637 keys, 1426920 bytes
+2025/04/22-17:51:15.207 581c Compacted 1@1 + 6@2 files => 12429154 bytes
+2025/04/22-17:51:15.210 581c compacted to: files[ 0 0 6 0 0 0 0 ]
+2025/04/22-17:51:15.211 581c Delete type=2 #2172
+2025/04/22-17:51:15.211 581c Delete type=2 #2173
+2025/04/22-17:51:15.211 581c Delete type=2 #2174
+2025/04/22-17:51:15.212 581c Delete type=2 #2175
+2025/04/22-17:51:15.212 581c Delete type=2 #2176
+2025/04/22-17:51:15.212 581c Delete type=2 #2177
+2025/04/22-17:51:15.212 581c Delete type=2 #2180
+2025/04/22-17:51:29.884 581c Level-0 table #2188: started
+2025/04/22-17:51:30.030 581c Level-0 table #2188: 1029441 bytes OK
+2025/04/22-17:51:30.036 581c Delete type=0 #2179
+2025/04/22-17:51:30.048 581c Compacting 1@1 + 6@2 files
+2025/04/22-17:51:30.278 581c Generated table #2189@1: 47347 keys, 2195617 bytes
+2025/04/22-17:51:30.485 581c Generated table #2190@1: 41776 keys, 2219068 bytes
+2025/04/22-17:51:30.651 581c Generated table #2191@1: 45379 keys, 2202365 bytes
+2025/04/22-17:51:30.827 581c Generated table #2192@1: 43228 keys, 2205290 bytes
+2025/04/22-17:51:30.958 581c Generated table #2193@1: 26347 keys, 2171676 bytes
+2025/04/22-17:51:31.132 581c Generated table #2194@1: 83569 keys, 1622052 bytes
+2025/04/22-17:51:31.132 581c Compacted 1@1 + 6@2 files => 12616068 bytes
+2025/04/22-17:51:31.135 581c compacted to: files[ 0 0 6 0 0 0 0 ]
