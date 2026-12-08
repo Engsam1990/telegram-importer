@@ -1,3 +1,4 @@
+import os
 import csv
 import time
 import asyncio
@@ -7,8 +8,8 @@ from telethon.tl.functions.contacts import ImportContactsRequest, GetContactsReq
 from telethon.tl.types import InputPhoneContact
 
 # Your Telegram API credentials
-api_id = 27636277  
-api_hash = 'baa9dd6bd903aa5022581a22d33a868b'
+api_id = int(os.environ["TELEGRAM_API_ID"])
+api_hash = os.environ["TELEGRAM_API_HASH"]
 
 # Use a session name to persist login
 client = TelegramClient('session_name', api_id, api_hash)

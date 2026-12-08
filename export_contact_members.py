@@ -1,3 +1,4 @@
+import os
 import csv
 import time
 import random
@@ -6,8 +7,8 @@ from telethon.errors import FloodWaitError, UserAlreadyParticipantError
 from telethon.tl.functions.channels import InviteToChannelRequest
 
 # ── YOUR CONFIG ─────────────────────────────────────────────────────
-api_id            = 27636277
-api_hash          = 'baa9dd6bd903aa50215891a22d33a868b'
+api_id            = int(os.environ["TELEGRAM_API_ID"])
+api_hash          = os.environ["TELEGRAM_API_HASH"]
 session_name      = 'sessions'               # your .session folder/name
 csv_path          = 'numeric_contacts.csv'           # CSV file
 destination_group = -1002646652075           # target group/channel ID

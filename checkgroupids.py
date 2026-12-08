@@ -1,7 +1,8 @@
+import os
 from telethon.sync import TelegramClient
 
-api_id = 24518630  # Your API ID
-api_hash = '4fc462668f7c34c4345215f47fb20d2a'  # Your API Hash
+api_id = int(os.environ["TELEGRAM_API_ID"])
+api_hash = os.environ["TELEGRAM_API_HASH"]
 
 client = TelegramClient('session_name', api_id, api_hash)
 

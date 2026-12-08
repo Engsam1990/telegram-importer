@@ -1,0 +1,21 @@
+# Telegram sessions - these files ARE a login. Never commit them.
+*.session
+*.session-journal
+
+# Harvested / personal data
+*.csv
+PyWhatKit_DB.txt
+
+# Browser profiles (can carry live sessions)
+whatsapp_selenium_profile/
+User_Data/
+
+# Secrets
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
