@@ -1,3 +1,4 @@
+import os
 import pandas as pd
 import re
 import time
@@ -7,8 +8,8 @@ from telethon.errors import PeerFloodError, FloodWaitError, UserPrivacyRestricte
 from telethon.tl.functions.messages import ExportChatInviteRequest
 
 # Telegram API credentials
-api_id = 27636277
-api_hash = 'baa9dd6bd903aa5022581a22d33a868b'
+api_id = int(os.environ["TELEGRAM_API_ID"])
+api_hash = os.environ["TELEGRAM_API_HASH"]
 destination_group = -4640517407  # Your group ID
 
 # Delay between invites in seconds

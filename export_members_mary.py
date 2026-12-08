@@ -1,3 +1,4 @@
+import os
 import time
 import random
 from telethon.sync import TelegramClient
@@ -5,8 +6,8 @@ from telethon.errors import FloodWaitError, UserAlreadyParticipantError
 from telethon.tl.functions.channels import InviteToChannelRequest
 
 # Replace with your API credentials
-api_id = 27636277  # Your API ID
-api_hash = 'baa9dd6bd903aa5022581a22d33a868b'  # Your API Hash
+api_id = int(os.environ["TELEGRAM_API_ID"])
+api_hash = os.environ["TELEGRAM_API_HASH"]
 #1002646652075 1001272093337  1002120744904
 source_group      = -1002120744904
 destination_group = -1002646652075
